@@ -1,4 +1,4 @@
-## Data set Origin
+## Introduction
 **Boston Housing dataset** was taken from the StatLib library which is maintained at Carnegie Mellon University. It was created by “Harrison, D. and Rubinfeld, D.L.”, for studying impact of clean air on House value.
 
 This dataset reports the median value of owner-occupied homes in about 500 U.S. census tracts in the Boston area, together with several variables which might help to explain the variation in median value across tracts.
@@ -6,6 +6,14 @@ This dataset reports the median value of owner-occupied homes in about 500 U.S. 
 The "Census Tract" is an area roughly equivalent to a neighborhood established by the Bureau of Census for analyzing populations. They generally encompass a population between 2,500 to 8,000 people.
 
 **This data set has 506 rows of data with 14 attributes.** There are no missing values in the data.
+
+## Data Collection Procedure
+
+As mentioned, dataset reports the median value of owner-occupied homes in about 500 U.S. census tracts in the Boston area.
+Most of the variables, including house value were extracted from 1970 U.S. Census data.
+
+
+
 
 ## Research Question
 As part of my research, I’m interested in seeing the correlation between house value  and
