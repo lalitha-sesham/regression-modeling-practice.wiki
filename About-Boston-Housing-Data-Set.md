@@ -1,4 +1,4 @@
-## About Data set
+## Data set Origin
 **Boston Housing dataset** was taken from the StatLib library which is maintained at Carnegie Mellon University. It was created by “Harrison, D. and Rubinfeld, D.L.”, for studying impact of clean air on House value.
 
 This dataset reports the median value of owner-occupied homes in about 500 U.S. census tracts in the Boston area, together with several variables which might help to explain the variation in median value across tracts.
