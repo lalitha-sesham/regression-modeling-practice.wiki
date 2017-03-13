@@ -30,8 +30,12 @@ AGE  |  proportion of owner-occupied units built prior to 1940
 **Model Buiding and Evaluation**
 
 Using Ordinary Least Squares functionality in  statsmodels formulas api module, a simple regression model is built.
+
+### Python Code
 I've placed the python code [here](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/BostonHousing_Reg-wk2.ipynb)
-Here is the model summary.
+
+
+### Model Summary.
 
 `OLS regression model for the association between % of units built prior to 1940 and house value`
                             `OLS Regression Results                            `
