@@ -96,7 +96,3 @@ Residual plot seems to be okay with no outliers beyond 2.5 times standard deviat
 
 
 
-From summary, it is observed that p-value is < 0.01 and hence we can infer that AGE ( proportion of units built prior to 1940) and  MEDV (house value) are statistically highly correlated.
-
-R-squared value of 0.142 indicates that 14.2 % of MEDV variation is explained by the variable AGE
-
