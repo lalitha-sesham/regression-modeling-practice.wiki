@@ -96,11 +96,15 @@ Residual plot seems to be okay with no outliers beyond 2.5 times standard deviat
 ![Residual Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/ResidualPlot.JPG)
 ![Leverage Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/LeveragePlot.JPG)
 
-From beta coefficients, it is seen that there is a positive correlation between MEDV and RM, AGE_L, ZN. Whereas a negative correlation between MEDV and DIS. These are expected.
+**Summary**
+From beta coefficients, it is seen that there is a positive correlation between MEDV and RM, ZN. Whereas a negative correlation between MEDV and DIS. These are supporting my hypothesis.
+
 However CRIM, LSTAT seem to have positive correlation which contradicts observation from  scatter plots of individual features. 
   
 Looking at Leverage plot it is noticed that there are some outliers. 
 Further, partial regression plots are drawn (can be seen in python notebook), which confirm  that indeed outliers were causing this positive correlation b/w CRIM, LSTAT and house value.
 
-However, RAD doesnt show any clear correlaion with house value.
+
+However, RAD doesnt show any clear correlaion with house value. 
+AGE_L is showing positive correlation.(might be because of log function) 
 
