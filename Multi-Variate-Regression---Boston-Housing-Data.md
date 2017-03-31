@@ -42,7 +42,7 @@ c) Social status
 d) Number of Rooms
 e) Proportion of houses built before 1940, in the tract 
 
-##Model Buiding and Evaluation
+## Model Building and Evaluation
 
 Using Ordinary Least Squares functionality in  statsmodels formulas api module, a simple regression model is built.
 
@@ -52,11 +52,49 @@ I've placed the python code [**here**](https://github.com/lalitha-sesham/regress
 
 ### Model Summary.
 
-From scatter plots, it is observed that 
-1. Avg Number of 
+Initially, univariate Regression models are built for NOX, INDUS, ZN, and all of them together
+
+Independent Variables | R-squared
+----------------------|--------------
+NOX  |  0.183
+INDUS  |  0.234
+ZN  |  0.13
+NOX,INDUS,ZN  |  0.253
+
+![Pollution Levels Model summary](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/NOX_INDUS_ZN_summary.JPG)
+
+From above model summary, it is observed that the variable INDUS is a confounding variable for NOX. This seems to be logical as it is generally observed that NOX levels do increase with industries presence.
+From Durbin Watson value, it can be inferred that NOX , INDUS, ZN are highly correlated.
+
+Then, a linear regression model is built by including all available features.
+![Model summary](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/LR_all_summary.JPG)
+
+This model gave R2 value of 0.75 . That means it could only explain 75% of the variation in the output.
+Here is the qq plot for this model.
+![qq plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/LR_all_qqplot.JPG)
+
+Looking at the qq plot, there seems to be a non linear relation between target variable and some of the features.
+
+So, added new feature AGE_L, a logarithmic function of AGE, and rebuilt the model. This has increased the Rsquared value to 0.921 . Here is the model summary.
+![NonLinear Model Summary](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/non_linear_regression_summary.JPG)
+
+qq plot and regression summary plots are shown below. qq plot seems to be almost inline with theoretical quantiles.
+
+![qqplot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/qq_plot_nonlinear.JPG)
+
+Looking at the p-values of the features, removed PTRATIO, NOX, INDUS and rebuilt the model.
+R squared value has reduced slightly to 0.915. However this reduction is negligible. So, this is considered as the final model. 
+
+Given below are the final model summary, qq plot, residual and Leverage plots.
+
+![Final Model summary](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/final_model_summary.JPG)
+![Final qq plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/final_qq.JPG)
+
+Residual plot seems to be okay with no outliers beyond 2.5 times standard deviation.
+![Residual Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/ResidualPlot.JPG)
+![Leverage Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/LeveragePlot.JPG)
 
 
-![Model summary](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/summary.JPG)
 
 From summary, it is observed that p-value is < 0.01 and hence we can infer that AGE ( proportion of units built prior to 1940) and  MEDV (house value) are statistically highly correlated.
 
