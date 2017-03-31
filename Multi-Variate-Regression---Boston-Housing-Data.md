@@ -36,11 +36,13 @@ B  |  1000(Bk - 0.63)^2 where Bk is the proportion of blacks by town
 
 As part of my research, I've built a Multi Variate Regression model to predict House value in a given tract based on features like
 
-a) Proximity from schools, employment centres  
-b) Pollution levels and
-c) Social status
-d) Number of Rooms
-e) Proportion of houses built before 1940, in the tract 
+a) Proximity from schools, employment centres  (DIS, RAD)
+b) Pollution levels and (NOX, INDUS, ZN)
+c) Social status (LSTAT )
+d) Number of Rooms (RM)
+e) Proportion of houses built before 1940, in the tract (AGE)
+
+My hypothesis is that AGE,LSTAT, DIS,RAD, NOX, INDUS,ZN are negatively correlated to house value where as RM is positively correlated.
 
 ## Model Building and Evaluation
 
@@ -85,7 +87,7 @@ qq plot and regression summary plots are shown below. qq plot seems to be almost
 Looking at the p-values of the features, removed PTRATIO, NOX, INDUS and rebuilt the model.
 R squared value has reduced slightly to 0.915. However this reduction is negligible. So, this is considered as the final model. 
 
-Given below are the final model summary, qq plot, residual and Leverage plots.
+Given below are the final model summary (containing coefficient values and R2 value), qq plot, residual and Leverage plots.
 
 ![Final Model summary](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/final_model_summary.JPG)
 ![Final qq plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/final_qq.JPG)
@@ -94,5 +96,11 @@ Residual plot seems to be okay with no outliers beyond 2.5 times standard deviat
 ![Residual Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/ResidualPlot.JPG)
 ![Leverage Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/LeveragePlot.JPG)
 
+From beta coefficients, it is seen that there is a positive correlation between MEDV and RM, AGE_L, ZN. Whereas a negative correlation between MEDV and DIS. These are expected.
+However CRIM, LSTAT seem to have positive correlation which contradicts observation from  scatter plots of individual features. 
+  
+Looking at Leverage plot it is noticed that there are some outliers. 
+Further, partial regression plots are drawn (can be seen in python notebook), which confirm  that indeed outliers were causing this positive correlation b/w CRIM, LSTAT and house value.
 
+However, RAD doesnt show any clear correlaion with house value.
 
