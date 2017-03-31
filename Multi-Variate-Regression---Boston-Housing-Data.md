@@ -97,6 +97,7 @@ Residual plot seems to be okay with no outliers beyond 2.5 times standard deviat
 ![Leverage Plot](https://github.com/lalitha-sesham/regression-modeling-practice/blob/master/scripts/LeveragePlot.JPG)
 
 **Summary**
+
 From beta coefficients, it is seen that there is a positive correlation between MEDV and RM, ZN. Whereas a negative correlation between MEDV and DIS. These are supporting my hypothesis.
 
 However CRIM, LSTAT seem to have positive correlation which contradicts observation from  scatter plots of individual features. 
