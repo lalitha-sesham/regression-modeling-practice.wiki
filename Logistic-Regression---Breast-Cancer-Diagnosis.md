@@ -41,7 +41,7 @@ I've placed the python code [**here**](https://github.com/lalitha-sesham/regress
 Initially created a model with all features and based on p-values, filtered TEXTURE,AREA,CONCAVE,SMOOTHNESS (mean, sd, large deviation for each of these ). i.e. Total 12 features were considered. 
 
 
-**Results Summary**
+### Results Summary
 
 
 `Logistic regression model `
@@ -76,7 +76,8 @@ Initially created a model with all features and based on p-values, filtered TEXT
 `=================================================================================`
 
 
-**Odds Ratios**
+### Odds Ratios
+
 `Intercept           6.515172`
 `TEXTURE_MN          0.651920`
 `AREA_MN             0.016376`
