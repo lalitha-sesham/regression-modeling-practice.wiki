@@ -38,11 +38,14 @@ I've placed the python code [**here**](https://github.com/lalitha-sesham/regress
 
 
 ### Model Summary.
-Initially created a model with all features and based on p-values, filtered TEXTURE,AREA,CONCAVE,SMOOTHNESS (mean, sd, large deviation for each of these ). i.e. Total 12 features were considered. 
+Initially created a model was created with all features. 
+Then, Based on p-values, 12 features were filtered ( Mean , Standard error and Largest value for each of the 4 features TEXTURE,AREA,CONCAVE,SMOOTHNESS ).  These are used in final logistic regression model.
 
 
 ### Results Summary
 
+Final model has R2 value of 0.9131.
+Given below are the p-values , 95% confidence intervals and odds ratios.
 
 `Logistic regression model `
 `Optimization terminated successfully.`
