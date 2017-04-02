@@ -77,7 +77,7 @@ Initially created a model with all features and based on p-values, filtered TEXT
 
 
 ### Odds Ratios
-
+|---------------|----------|
 | Intercept     | 6.515172 |
 | TEXTURE_MN    | 0.65192  |
 | AREA_MN       | 0.016376 |
