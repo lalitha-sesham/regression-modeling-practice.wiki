@@ -78,31 +78,34 @@ Initially created a model with all features and based on p-values, filtered TEXT
 
 ### Odds Ratios
 
-`Intercept           6.515172`
-`TEXTURE_MN          0.651920`
-`AREA_MN             0.016376`
-`SMOOTHNESS_MN       0.535937`
-`CONCAVE_MN          7.898563`
-`TEXTURE_SE          0.271023`
-`AREA_SE          5247.456499`
-`SMOOTHNESS_SE       1.354028`
-`CONCAVE_SE          0.450856`
-`TEXTURE_L          26.707105`
-`AREA_L          13382.546278`
-`SMOOTHNESS_L        3.830140`
-`CONCAVE_L          17.252942`
-`dtype: float64`
-               `Lower CI         Upper CI           OR`
-`Intercept      1.338633        31.709571     6.515172`
-`TEXTURE_MN     0.083950         5.062517     0.651920`
-`AREA_MN        0.000017        15.694363     0.016376`
-`SMOOTHNESS_MN  0.088178         3.257385     0.535937`
-`CONCAVE_MN     0.313858       198.775399     7.898563`
-`TEXTURE_SE     0.047147         1.557973     0.271023`
-`AREA_SE       32.290546    852751.126395  5247.456499`
-`SMOOTHNESS_SE  0.268423         6.830229     1.354028`
-`CONCAVE_SE     0.027543         7.380093     0.450856`
-`TEXTURE_L      1.515244       470.729255    26.707105`
-`AREA_L         0.573956 312031847.506453 13382.546278`
-`SMOOTHNESS_L   0.424978        34.519347     3.830140`
-`CONCAVE_L      0.379200       784.979698    17.252942`
+| Intercept     | 6.515172 |
+| TEXTURE_MN    | 0.65192  |
+| AREA_MN       | 0.016376 |
+| SMOOTHNESS_MN | 0.535937 |
+| CONCAVE_MN    | 7.898563 |
+| TEXTURE_SE    | 0.271023 |
+| AREA_SE       | 5247.456 |
+| SMOOTHNESS_SE | 1.354028 |
+| CONCAVE_SE    | 0.450856 |
+| TEXTURE_L     | 26.70711 |
+| AREA_L        | 13382.55 |
+| SMOOTHNESS_L  | 3.83014  |
+| CONCAVE_L     | 17.25294 |
+
+**Confidence Intervals**
+
+|               | LowerCI  | Upper CI | OR       |
+|---------------|----------|----------|----------|
+| Intercept     | 1.338633 | 31.70957 | 6.515172 |
+| TEXTURE_MN    | 0.08395  | 5.062517 | 0.65192  |
+| AREA_MN       | 0.000017 | 15.69436 | 0.016376 |
+| SMOOTHNESS_MN | 0.088178 | 3.257385 | 0.535937 |
+| CONCAVE_MN    | 0.313858 | 198.7754 | 7.898563 |
+| TEXTURE_SE    | 0.047147 | 1.557973 | 0.271023 |
+| AREA_SE       | 32.29055 | 852751.1 | 5247.456 |
+| SMOOTHNESS_SE | 0.268423 | 6.830229 | 1.354028 |
+| CONCAVE_SE    | 0.027543 | 7.380093 | 0.450856 |
+| TEXTURE_L     | 1.515244 | 470.7293 | 26.70711 |
+| AREA_L        | 0.573956 | 3.12E+08 | 13382.55 |
+| SMOOTHNESS_L  | 0.424978 | 34.51935 | 3.83014  |
+| CONCAVE_L     | 0.3792   | 784.9797 | 17.25294 |
