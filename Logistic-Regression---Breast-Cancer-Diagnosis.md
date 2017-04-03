@@ -66,7 +66,7 @@ Given below are the p-values , 95% confidence intervals and odds ratios.
 
 `Method:                           MLE   Df Model:                           12`
 
-`Date:                Mon, 03 Apr 2017   Pseudo R-squ.:                  0.9131`
+`Date:                Mon, 03 Apr 2017   **Pseudo R-squ.:                  0.9131**`
 
 `Time:                        01:25:02   Log-Likelihood:                -32.643`
 
@@ -107,25 +107,6 @@ Given below are the p-values , 95% confidence intervals and odds ratios.
 `CONCAVE_L         2.8480      1.948      1.462      0.144        -0.970     6.666`
 
 `=================================================================================`
-
-
-
-### Odds Ratios
-|               |   |
-|---------------|----------|
-| Intercept     | 6.515172 |
-| TEXTURE_MN    | 0.65192  |
-| AREA_MN       | 0.016376 |
-| SMOOTHNESS_MN | 0.535937 |
-| CONCAVE_MN    | 7.898563 |
-| TEXTURE_SE    | 0.271023 |
-| AREA_SE       | 5247.456 |
-| SMOOTHNESS_SE | 1.354028 |
-| CONCAVE_SE    | 0.450856 |
-| TEXTURE_L     | 26.70711 |
-| AREA_L        | 13382.55 |
-| SMOOTHNESS_L  | 3.83014  |
-| CONCAVE_L     | 17.25294 |
 
 
 
