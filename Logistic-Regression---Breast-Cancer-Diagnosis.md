@@ -127,6 +127,11 @@ Given below are the p-values , 95% confidence intervals and odds ratios.
 | SMOOTHNESS_L  | 3.83014  |
 | CONCAVE_L     | 17.25294 |
 
+From Odds Ratios, it can be seen that AREA_L, AREA_SE, TEXTURE_L, CONCAVE_L and CONCAVE_MN are the most significant features. 
+
+When p-values are also taken into consideration, AREA_SE (p-value 0.001) is more significant compared to AREA_L (p-value=0.064)
+
+
 **Confidence Intervals**
 
 |               | LowerCI  | Upper CI | OR       |
