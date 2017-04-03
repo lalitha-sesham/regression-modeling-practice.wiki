@@ -127,25 +127,25 @@ Given below are the p-values , 95% confidence intervals and odds ratios.
 | SMOOTHNESS_L  | 3.83014  |
 | CONCAVE_L     | 17.25294 |
 
+
+
+**Model summary**
+|               | LowerCI  | Upper CI | p-value | Odds Ratio |
+|---------------|----------|----------|---------|------------|
+| Intercept     | 1.338633 | 31.70957 | 0.02    | 6.515172   |
+| TEXTURE_MN    | 0.08395  | 5.062517 | 0.682   | 0.65192    |
+| AREA_MN       | 0.000017 | 15.69436 | 0.24    | 0.016376   |
+| SMOOTHNESS_MN | 0.088178 | 3.257385 | 0.498   | 0.535937   |
+| CONCAVE_MN    | 0.313858 | 198.7754 | 0.209   | 7.898563   |
+| TEXTURE_SE    | 0.047147 | 1.557973 | 0.143   | 0.271023   |
+| AREA_SE       | 32.29055 | 852751.1 | 0.001   | 5247.456   |
+| SMOOTHNESS_SE | 0.268423 | 6.830229 | 0.714   | 1.354028   |
+| CONCAVE_SE    | 0.027543 | 7.380093 | 0.576   | 0.450856   |
+| TEXTURE_L     | 1.515244 | 470.7293 | 0.025   | 26.70711   |
+| AREA_L        | 0.573956 | 3.12E+08 | 0.064   | 13382.55   |
+| SMOOTHNESS_L  | 0.424978 | 34.51935 | 0.231   | 3.83014    |
+| CONCAVE_L     | 0.3792   | 784.9797 | 0.144   | 17.25294   |
+
 From Odds Ratios, it can be seen that AREA_L, AREA_SE, TEXTURE_L, CONCAVE_L and CONCAVE_MN are the most significant features. 
 
 When p-values are also taken into consideration, AREA_SE (p-value 0.001) is more significant compared to AREA_L (p-value=0.064)
-
-
-**Confidence Intervals**
-
-|               | LowerCI  | Upper CI | OR       |
-|---------------|----------|----------|----------|
-| Intercept     | 1.338633 | 31.70957 | 6.515172 |
-| TEXTURE_MN    | 0.08395  | 5.062517 | 0.65192  |
-| AREA_MN       | 0.000017 | 15.69436 | 0.016376 |
-| SMOOTHNESS_MN | 0.088178 | 3.257385 | 0.535937 |
-| CONCAVE_MN    | 0.313858 | 198.7754 | 7.898563 |
-| TEXTURE_SE    | 0.047147 | 1.557973 | 0.271023 |
-| AREA_SE       | 32.29055 | 852751.1 | 5247.456 |
-| SMOOTHNESS_SE | 0.268423 | 6.830229 | 1.354028 |
-| CONCAVE_SE    | 0.027543 | 7.380093 | 0.450856 |
-| TEXTURE_L     | 1.515244 | 470.7293 | 26.70711 |
-| AREA_L        | 0.573956 | 3.12E+08 | 13382.55 |
-| SMOOTHNESS_L  | 0.424978 | 34.51935 | 3.83014  |
-| CONCAVE_L     | 0.3792   | 784.9797 | 17.25294 |
