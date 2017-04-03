@@ -66,7 +66,7 @@ Given below are the p-values , 95% confidence intervals and odds ratios.
 
 `Method:                           MLE   Df Model:                           12`
 
-`Date:                Mon, 03 Apr 2017   **Pseudo R-squ.:                  0.9131**`
+`Date:                Mon, 03 Apr 2017   Pseudo R-squ.:                  0.9131`
 
 `Time:                        01:25:02   Log-Likelihood:                -32.643`
 
